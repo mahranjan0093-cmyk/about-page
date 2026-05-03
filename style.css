@@ -1,0 +1,128 @@
+@import url("https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700;900&display=swap");
+
+* {
+  margin: 0%;
+  padding: 0%;
+  box-sizing: border-box;
+  scroll-behavior: smooth;
+}
+
+:root {
+  --background: #050816;
+  --card: #111827;
+  --primarybtn: #007bff;
+  --primary: #a100d6;
+  --text: #ffffff;
+}
+
+body {
+  margin: 0;
+  overflow: hidden;
+  background: #0a0a0a;
+  font-family: "Orbitron", sans-serif;
+}
+
+.content-overlay {
+  position: relative;
+  z-index: 10;
+}
+
+.glow-text {
+  text-shadow:
+    0 0 10px rgba(0, 255, 255, 0.5),
+    0 0 20px rgba(0, 255, 255, 0.3),
+    0 0 30px rgba(0, 255, 255, 0.2);
+}
+
+.neon-border {
+  box-shadow:
+    0 0 5px rgba(0, 255, 255, 0.5),
+    0 0 10px rgba(0, 255, 255, 0.3),
+    inset 0 0 5px rgba(0, 255, 255, 0.2);
+}
+
+.glitch {
+  animation: glitch 2s infinite;
+}
+
+@keyframes glitch {
+  0%,
+  100% {
+    transform: translate(0);
+  }
+
+  20% {
+    transform: translate(-2px, 2px);
+  }
+
+  40% {
+    transform: translate(-2px, -2px);
+  }
+
+  60% {
+    transform: translate(2px, 2px);
+  }
+
+  80% {
+    transform: translate(2px, -2px);
+  }
+}
+
+::-webkit-scrollbar {
+  display: none;
+}
+
+.floating {
+  animation: float 6s ease-in-out infinite;
+}
+
+@keyframes float {
+  0%,
+  100% {
+    transform: translateY(0px);
+  }
+
+  50% {
+    transform: translateY(-20px);
+  }
+}
+
+.pulse-glow {
+  animation: pulseGlow 3s ease-in-out infinite;
+}
+
+@keyframes pulseGlow {
+  0%,
+  100% {
+    box-shadow: 0 0 20px rgba(0, 255, 255, 0.3);
+  }
+
+  50% {
+    box-shadow:
+      0 0 40px rgba(0, 255, 255, 0.6),
+      0 0 60px rgba(0, 255, 255, 0.3);
+  }
+}
+
+.contact {
+  clip-path: polygon(
+    0% 25px,
+    25px 0%,
+    100% 0%,
+    100% calc(100% - 25px),
+    calc(100% - 25px) 100%,
+    0% 100%
+  );
+}
+
+.card {
+  clip-path: polygon(
+    0% 25px,
+    25px 0%,
+    100% 0%,
+    100% calc(100% - 25px),
+    calc(100% - 25px) 100%,
+    0% 100%
+  );
+}
+

@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <link rel="stylesheet" href="./style.css">
+</head>
+
+<body class="w-full h-auto text-white overflow-y-auto bg-[var(--background)]">
+
+  <div class="content-overlay min-h-screen flex flex-col items-center justify-center px-4 py-6">
+    <div class="text-center mb-12 floating">
+      <h1 class="text-6xl md:text-8xl text-[var(--primary)] font-black mb-4 glow-text glitch tracking-wider">
+        NEXUS GAMING
+      </h1>
+      <div class="h-1 w-64 mx-auto bg-gradient-to-r from-transparent via-cyan-400 to-transparent mb-2"></div>
+      <p class="text-xl md:text-2xl text-[var(--text)] tracking-widest uppercase">
+        Game studio for everyone <br>
+        <span class="glow-text">🎮</span>
+      </p>
+    </div>
+
+    <div class="mb-4 flex flex-wrap justify-center gap-12 text-center">
+      <div>
+        <div
+          class="card w-[150px] h-[80px] border border-cyan-500 rounded-lg flex items-center justify-center text-3xl font-bold text-cyan-400"
+          id="playerCount">0</div>
+        <div class="text-sm text-gray-300 uppercase tracking-wider">Players Online</div>
+      </div>
+      <div>
+        <div
+          class="card w-[150px] h-[80px] border border-cyan-500 rounded-lg flex items-center justify-center text-3xl font-bold text-purple-400"
+          id="matchCount">0</div>
+        <div class="text-sm text-gray-300 uppercase tracking-wider">Matches Today</div>
+      </div>
+      <div>
+        <div
+          class="card w-[150px] h-[80px] border border-cyan-500 rounded-lg flex items-center justify-center text-3xl font-bold text-green-400"
+          id="winCount">0</div>
+        <div class="text-sm text-gray-300 uppercase tracking-wider">Total Wins</div>
+      </div>
+    </div>
+
+    <div class="flex flex-col sm:flex-row gap-6 mb-[100px] mt-[100px]">
+      <a href="#"
+        class="px-8 py-4 bg-[var(--primarybtn)] rounded-lg 
+                           font-bold text-lg tracking-wider hover:bg-cyan-500 hover:to-blue-500 transition-all duration-300 neon-border glow-text">
+        BUY NOW
+      </a>
+      <a href="#contact" class="px-8 py-4 border-2 border-cyan-500/50 rounded-lg font-bold text-lg 
+                           tracking-wider hover:bg-cyan-500/20 transition-all duration-300 
+                           text-cyan-300">
+        CONTACT
+      </a>
+    </div>
+
+    <div class="grid grid-cols-1 md:grid-cols-3 gap-6 max-w-5xl w-full mb-12">
+
+      <div class="bg-[var(--card)] border border-cyan-500/30 rounded-lg p-6 
+                        hover:border-cyan-400 transition-all duration-300 neon-border pulse-glow">
+        <div class="text-4xl mb-4 text-center">⚔️</div>
+        <h3 class="text-xl font-bold text-cyan-300 text-center mb-2">Battle Arena</h3>
+        <p class="text-gray-400 text-center text-sm">Unleash Your Power</p>
+      </div>
+
+      <div class="bg-[var(--card)] border border-purple-500/30 rounded-lg p-6 
+                        hover:border-purple-400 transition-all duration-300 neon-border pulse-glow">
+        <div class="text-4xl mb-4 text-center">🏆</div>
+        <h3 class="text-xl font-bold text-purple-300 text-center mb-2">Tournaments</h3>
+        <p class="text-gray-400 text-center text-sm">Competitive Play</p>
+      </div>
+
+      <div class="bg-[var(--card)] border border-green-500/30 rounded-lg p-6 
+                        hover:border-green-400 transition-all duration-300 neon-border pulse-glow">
+        <div class="text-4xl mb-4 text-center">🎮</div>
+        <h3 class="text-xl font-bold text-green-300 text-center mb-2">Games Room</h3>
+        <p class="text-gray-400 text-center text-sm">Casual Gaming</p>
+      </div>
+    </div>
+
+    <div id="contact" class="w-full h-auto">
+      <h1 class="text-5xl font-bold neon-text mb-4 text-center">Contact</h1>
+      <p class="text-1xl font-bold text-gray-200 mb-8 text-center">Gaming Studio</p>
+      <div class="w-full grid grid-cols-1 md:grid-cols-2 sm:grid-cols-1 gap-6">
+
+        <div class="w-full h-auto p-6 border border-cyan-500 flex flex-col contact">
+          <div>
+            <h1 class="text-xl text-cyan-500 mb-6 glow-text text-center">ABOUT US</h1>
+            <p class="mx-10 text-justify sm:mx-0">We'r a team of game lover creating fun, smooth, and
+              excting games
+              for players everywhere. Our goal is simple: bring you great gameplay, fair challenges , and
+              non-stop entertainment. Play anywhere, anytime. Join us and level up your fun! Lorem ipsum
+              dolor sit amet, consectetur adipisicing elit. Provident autem aliquid cupiditate
+              dignissimos, obcaecati nihil delectus animi beatae adipisci sint molestiae repellendus
+              molestias labore numquam ipsum quaerat dolor rerum ea. Veniam cum eum iste veritatis beatae
+              itaque sequi neque et.</p>
+            <div class="w-full flex gap-6 mt-10 py-6 justify-center">
+              <button id="discordLink"
+                class="btn-neon flex items-center space-x-2 text-start hover:text-cyan-500 sm:text-sm">
+                <i class="fab fa-discord"></i>
+                <span>Discord</span>
+              </button>
+              <button id="itchLink" class="btn-neon flex items-center space-x-2 hover:text-cyan-500 sm:text-sm">
+                <i class="fab fa-itch-io"></i>
+                <span>Itch.io</span>
+              </button>
+              <button id="githubLink" class="btn-neon flex items-center space-x-2 hover:text-cyan-500 sm:text-sm">
+                <i class="fab fa-github"></i>
+                <span>GitHub</span>
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <div class="w-full border border-cyan-500 p-6 contact">
+          <h1 class="text-yellow-400 text-center text-xl">CONTACT</h1>
+          <div class="w-full grid grid-cols-1 gap-4 mt-6">
+            <label class="text-cyan-300 text-left" for="name">NAME</label>
+            <input id="name" class="w-full h-[40px] bg-cyan-300/10 px-3 outline-none" type="text" placeholder="NAME">
+            <label class="text-cyan-300 text-left" for="Email">EMAIL</label>
+            <input id="email" class="w-full h-[40px] bg-cyan-300/10 px-3 outline-none" type="email"
+              placeholder="EMAIL ADDRESS">
+            <label class="text-cyan-300 text-left for=" text>MESSAGE</label>
+            <textarea id="message" class="w-full h-[100px] bg-cyan-300/10 px-3 py-2 outline-none" name="text"
+              placeholder="ENTER YOUR MESSAGES."></textarea>
+            <div class="flex justify-between gap-4 mt-6 mb-6">
+              <button id="submitBtn"
+                class="w-full h-[40px] border border-cyan-500/30 hover:bg-[var(--primarybtn)] hover:shadow-[0_0_10px_cyan] transition duration-300">SUBMIT</button>
+              <button id="cancelBtn"
+                class="w-full h-[40px] border border-cyan-500/30 hover:bg-red-500 hover:shadow-[0_0_10px_red] transition duration-300">CANCEL</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+  <footer
+    class="text-center text-gray-400 text-xs pb-6 tracking-wider flex gap-4 justify-center border-t border-cyan-500/20 pt-6 mt-4">
+    <span>© 2025 NEXUS GAMING</span>
+    <span>✦ SYNAPSE STUDIO ✦</span>
+  </footer>
+  <script>
+    function animateValue(id, start, end, duration) {
+      let obj = document.getElementById(id);
+      let range = end - start;
+      let current = start;
+      let increment = end > start ? 1 : -1;
+      let stepTime = Math.abs(Math.floor(duration / range));
+
+      let timer = setInterval(() => {
+        current += increment;
+        obj.textContent = current;
+
+        if (current == end) {
+          clearInterval(timer);
+        }
+      }, stepTime);
+    }
+
+    animateValue("playerCount", 0, 1280, 2000);
+    animateValue("matchCount", 0, 320, 2000);
+    animateValue("winCount", 0, 890, 2000);
+
+    document.getElementById("discordLink").onclick = () => {
+      window.open("https://discord.com", "_blank");
+    };
+
+    document.getElementById("itchLink").onclick = () => {
+      window.open("https://itch.io", "_blank");
+    };
+
+    document.getElementById("githubLink").onclick = () => {
+      window.open("https://github.com", "_blank");
+    };
+
+    const nameInput = document.getElementById("name");
+    const emailInput = document.getElementById("email");
+    const messageInput = document.getElementById("message");
+
+    const submitBtn = document.getElementById("submitBtn");
+    const cancelBtn = document.getElementById("cancelBtn");
+
+    // ساخت پیام (alert زیبا)
+    function showMessage(text, color = "cyan") {
+      const msg = document.createElement("div");
+      msg.textContent = text;
+
+      msg.className = `
+            fixed top-5 right-5 px-6 py-3 rounded-lg text-white
+            bg-${color}-500 shadow-lg z-50
+        `;
+
+      document.body.appendChild(msg);
+
+      setTimeout(() => {
+        msg.remove();
+      }, 3000);
+    }
+
+    function validateEmail(email) {
+      return /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email);
+    }
+
+    submitBtn.onclick = () => {
+      const name = nameInput.value.trim();
+      const email = emailInput.value.trim();
+      const message = messageInput.value.trim();
+
+      if (!name || !email || !message) {
+        showMessage("⚠️ Please fill all fields", "red");
+        return;
+      }
+
+      if (!validateEmail(email)) {
+        showMessage("❌ Invalid email", "red");
+        return;
+      }
+
+      showMessage("✅ Message sent successfully!", "green");
+
+      // reset form
+      nameInput.value = "";
+      emailInput.value = "";
+      messageInput.value = "";
+    };
+
+    cancelBtn.onclick = () => {
+      nameInput.value = "";
+      emailInput.value = "";
+      messageInput.value = "";
+
+      showMessage("❌ Form cleared", "red");
+    };
+  </script>
+</body>
+
+</html>
